@@ -259,3 +259,18 @@ Any mkwii distribution making use of WiiCompiled must be licensed under GPL v3.0
 Not affiliated with, endorsed by, or associated with Nintendo. Mario Kart Wii is a trademark of
 Nintendo. No Nintendo intellectual property is contained in, distributed with, or obtainable
 through this project.
+
+
+## Support This Project 💜
+
+If Wiicompiled helps you or your company, please consider supporting development.
+Every contribution, no matter how small, makes a real difference.
+
+| Platform | Link |
+|----------|------|
+| GitHub Sponsors | [❤️ Sponsor](https://github.com/sponsors/ElowenMirebank) |
+| Open Collective | [💚 Donate](https://opencollective.com/Wiicompiled) |
+| Ko-fi | [☕ Buy us a coffee](https://ko-fi.com/ElowenMirebank) |
+| Patreon | [🎨 Become a patron](https://patreon.com/ElowenMirebank) |
+
+Thank you! 🙏 Every sponsor gets a shout-out in our monthly newsletter.
